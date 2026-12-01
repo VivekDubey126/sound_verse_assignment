@@ -1,0 +1,11 @@
+node_modules/
+.git/
+data/
+src/data/
+.env
+.env.*
+!.env.example
+*.zip
+*.db
+*.db-*
+*.log

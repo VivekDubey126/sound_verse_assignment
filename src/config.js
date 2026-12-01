@@ -4,7 +4,11 @@ require('dotenv').config();
 const config = {
   port: parseInt(process.env.PORT || '3000', 10),
   nodeEnv: process.env.NODE_ENV || 'development',
-  baseUrl: process.env.BASE_URL || 'http://localhost:3000',
+  baseUrl:
+    process.env.BASE_URL ||
+    (process.env.RAILWAY_PUBLIC_DOMAIN ? `https://${process.env.RAILWAY_PUBLIC_DOMAIN}` : '') ||
+    process.env.RENDER_EXTERNAL_URL ||
+    'http://localhost:3000',
 
   jwtSecret: process.env.JWT_SECRET || 'dev-jwt-secret-soundverse-2026',
   jwtExpiresIn: '24h',

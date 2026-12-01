@@ -8,6 +8,9 @@
     "dev": "node --watch src/index.js",
     "test": "node tests/run-all.js"
   },
+  "engines": {
+    "node": ">=22.13.0"
+  },
   "keywords": [
     "soundverse",
     "music",

@@ -4,6 +4,8 @@ info:
   description: Self-serve developer API for AI music generation.
   version: 1.0.0
 servers:
+  - url: /
+    description: Current deployment server
   - url: http://localhost:3000
     description: Local development server
 paths:
