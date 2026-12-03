@@ -4,7 +4,16 @@ A self-serve developer API platform for AI music generation. Built to enforce mu
 
 ---
 
-## ⚡ Quick Start (One Command)
+## 🚀 Live Deployment (Railway)
+
+- **Live Developer Dashboard:** [https://soundverse-api-production.up.railway.app/](https://soundverse-api-production.up.railway.app/)
+- **Interactive Swagger API Docs:** [https://soundverse-api-production.up.railway.app/docs](https://soundverse-api-production.up.railway.app/docs)
+- **Quickstart Guide:** [https://soundverse-api-production.up.railway.app/quickstart](https://soundverse-api-production.up.railway.app/quickstart)
+- **Health Check:** [https://soundverse-api-production.up.railway.app/health](https://soundverse-api-production.up.railway.app/health)
+
+---
+
+## ⚡ Quick Start (Local)
 
 ```bash
 # 1. Install dependencies
